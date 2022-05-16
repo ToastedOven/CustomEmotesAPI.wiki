@@ -32,7 +32,7 @@ For more info, see [the full blender flow](https://github.com/ToastedOven/Custom
 
 This is a much more open ended step. Depending on the emote you are setting up, you might want some props to spawn around or attached to the character during an emote. At this point, you should create any and all props you need before setting up your Assetbundle.
 
-For a small example, see [INSERT EXAMPLE LIGHT SHOW PROP HERE]
+For a small example, see [the example prop page](https://github.com/ToastedOven/CustomEmotesAPI/wiki/Example-Prop)
 
 #### Exporting to your project
 
