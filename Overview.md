@@ -20,13 +20,13 @@ For ripping animations from games, you're on your own. It largely varies from ga
 
 For creating your own animations, Unsaved Trash#0001 has created a [boilerplate blender file](https://github.com/ToastedOven/CustomEmotesAPI/blob/main/UnsavedTrashs_ChadRigTM1.6.1.blend) which contains the default Unity humanoid guy.
 
-For more info, see [INSERT FULL BLENDER FLOW HERE]
+For more info, see [the full blender flow](https://github.com/ToastedOven/CustomEmotesAPI/wiki/Full-Blender-Flow)
 
 #### Import animation into unity
 
 Once you are satisfied with your animation. Save your blend file (or FBX if you are cringe) somewhere into your Unity project.
 
-For more info, see [INSERT FULL BLENDER FLOW HERE]
+For more info, see [the full blender flow](https://github.com/ToastedOven/CustomEmotesAPI/wiki/Full-Blender-Flow)
 
 #### Creating extra props
 
