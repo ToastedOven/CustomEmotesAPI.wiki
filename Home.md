@@ -1,18 +1,18 @@
 # Glossary
 
-* [Creating Emotes](https://github.com/ToastedOven/CustomEmotesAPI/wiki/Home#creating-emotes)
-* [Creating Emote Skeletons](https://github.com/ToastedOven/CustomEmotesAPI/wiki/Home#creating-emote-skeletons-aka-add-support-for-modded-characters)
+* [Creating Emotes](https://github.com/ToastedOven/CustomEmotesAPI/wiki#creating-emotes)
+* [Creating Emote Skeletons](https://github.com/ToastedOven/CustomEmotesAPI/wiki#creating-emote-skeletons-aka-add-support-for-modded-characters)
 
 ## Creating Emotes
 
 ### General Flow for Creating Emotes
 
-1. [Rip/Create a humanoid animation in Blender or your modelling program of choice](https://github.com/ToastedOven/CustomEmotesAPI/wiki/Home#ripcreate-a-humanoid-animation-in-blender)
-2. [Import said humanoid animation into unity](https://github.com/ToastedOven/CustomEmotesAPI/wiki/Home#import-animation-into-unity)
-3. [Import/create any extra props you will need for said emote (Optional)](https://github.com/ToastedOven/CustomEmotesAPI/wiki/Home#creating-extra-props)
-4. [Export the Assetbundle with animation and props, if any, into your dll project](https://github.com/ToastedOven/CustomEmotesAPI/wiki/Home#exporting-to-your-project)
-5. [Create WWise events and import the bnk file into your dll project (Optional)](https://github.com/ToastedOven/CustomEmotesAPI/wiki/Home#using-wwise)
-6. [In code, add your imported .anim files to CustomEmotesAPI](https://github.com/ToastedOven/CustomEmotesAPI/wiki/Home#importing-the-animations-to-customemotesapi)
+1. [Rip/Create a humanoid animation in Blender or your modelling program of choice](https://github.com/ToastedOven/CustomEmotesAPI/wiki#ripcreate-a-humanoid-animation-in-blender)
+2. [Import said humanoid animation into unity](https://github.com/ToastedOven/CustomEmotesAPI/wiki#import-animation-into-unity)
+3. [Import/create any extra props you will need for said emote (Optional)](https://github.com/ToastedOven/CustomEmotesAPI/wiki#creating-extra-props)
+4. [Export the Assetbundle with animation and props, if any, into your dll project](https://github.com/ToastedOven/CustomEmotesAPI/wiki#exporting-to-your-project)
+5. [Create WWise events and import the bnk file into your dll project (Optional)](https://github.com/ToastedOven/CustomEmotesAPI/wiki#using-wwise)
+6. [In code, add your imported .anim files to CustomEmotesAPI](https://github.com/ToastedOven/CustomEmotesAPI/wiki#importing-the-animations-to-customemotesapi)
 
 #### Rip/Create a humanoid animation in Blender
 
@@ -54,12 +54,12 @@ For more info on all the ways to setup an animation with CustomEmotesAPI, see [I
 
 ### General Flow for Creating Emote Skeletons
 
-1. [Create a copy of the Blend/FBX file you use for the character's body](https://github.com/ToastedOven/CustomEmotesAPI/wiki/Home#create-a-copy-of-the-character-body)
-2. [Using said copy, configure it in unity to be as accurate to humanoid as possible](https://github.com/ToastedOven/CustomEmotesAPI/wiki/Home#configure-new-body-to-be-humanoid)
-3. [Create a new prefab with this humanoid body](https://github.com/ToastedOven/CustomEmotesAPI/wiki/Home#creating-prefab)
-4. [Give the prefab an animator with root motion turned off](https://github.com/ToastedOven/CustomEmotesAPI/wiki/Home#setting-up-the-animator)
-5. [Export the Assetbundle into your dll project](https://github.com/ToastedOven/CustomEmotesAPI/wiki/Home#exporting-your-skeleton)
-6. [Setup the prefab to be imported upon SurvivorCatalog.Init](https://github.com/ToastedOven/CustomEmotesAPI/wiki/Home#setup-the-prefab-to-be-imported)
+1. [Create a copy of the Blend/FBX file you use for the character's body](https://github.com/ToastedOven/CustomEmotesAPI/wiki#create-a-copy-of-the-character-body)
+2. [Using said copy, configure it in unity to be as accurate to humanoid as possible](https://github.com/ToastedOven/CustomEmotesAPI/wiki#configure-new-body-to-be-humanoid)
+3. [Create a new prefab with this humanoid body](https://github.com/ToastedOven/CustomEmotesAPI/wiki#creating-prefab)
+4. [Give the prefab an animator with root motion turned off](https://github.com/ToastedOven/CustomEmotesAPI/wiki#setting-up-the-animator)
+5. [Export the Assetbundle into your dll project](https://github.com/ToastedOven/CustomEmotesAPI/wiki#exporting-your-skeleton)
+6. [Setup the prefab to be imported upon SurvivorCatalog.Init](https://github.com/ToastedOven/CustomEmotesAPI/wiki#setup-the-prefab-to-be-imported)
 
 #### Create a copy of the character body
 
