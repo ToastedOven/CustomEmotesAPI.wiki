@@ -69,7 +69,7 @@ In your unity project, find the body blend/fbx file you use for said survivor/en
 
 Once you have your copy, select it and go to the rig tab and select humanoid animation type. Hit apply and once it has auto set the body up, click configure and verify everything looks normal and is in T-Pose.
 
-For more info on this see [INSERT EXAMPLE REX SETUP HERE]
+For more info on this see [example humanoid setup](https://github.com/ToastedOven/CustomEmotesAPI/wiki/Example-Humanoid-Setup)
 
 #### Creating prefab
 
