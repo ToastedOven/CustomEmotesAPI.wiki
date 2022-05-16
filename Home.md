@@ -48,7 +48,7 @@ If your emote is going to contain audio, you will need start and stop events fro
 
 Once you have your Assetbundle (and possible bnk file). All that's left is to import them into the game. If you want, there is an [example project](https://github.com/ToastedOven/ExampleEmotePlugin) which you can download and use to quickly setup your emotes.
 
-For more info on all the ways to setup an animation with CustomEmotesAPI, see [INSERT DOCUMENTATION ON ADDCUSTOMANIMATION]
+For more info on all the ways to setup an animation with CustomEmotesAPI, see [page for adding custom animations](https://github.com/ToastedOven/CustomEmotesAPI/wiki/Importing-Custom-Animations-in-Code)
 
 ## Creating Emote Skeletons (AKA: add support for modded characters)
 
