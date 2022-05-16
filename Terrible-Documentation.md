@@ -1,18 +1,18 @@
 Here I will document (probably) everything you can do when Importing Emotes/EmoteSkeletons.
 
-[Importing Emote Skeletons](https://github.com/ToastedOven/CustomEmotesAPI/wiki/Terrible-Documentation/_edit#importing-emote-skeletons)
+[Importing Emote Skeletons](https://github.com/ToastedOven/CustomEmotesAPI/wiki/Terrible-Documentation#importing-emote-skeletons)
 
-[Importing Animations](https://github.com/ToastedOven/CustomEmotesAPI/wiki/Terrible-Documentation/_edit#importing-animations)
+[Importing Animations](https://github.com/ToastedOven/CustomEmotesAPI/wiki/Terrible-Documentation#importing-animations)
 
-[When Animation Plays](https://github.com/ToastedOven/CustomEmotesAPI/wiki/Terrible-Documentation/_edit#when-animation-plays)
+[When Animation Plays](https://github.com/ToastedOven/CustomEmotesAPI/wiki/Terrible-Documentation#when-animation-plays)
 
-[When Emote Spot Joined](https://github.com/ToastedOven/CustomEmotesAPI/wiki/Terrible-Documentation/_edit#when-emote-spot-joined)
+[When Emote Spot Joined](https://github.com/ToastedOven/CustomEmotesAPI/wiki/Terrible-Documentation#when-emote-spot-joined)
 
-[BoneMapper Useful Info](https://github.com/ToastedOven/CustomEmotesAPI/wiki/Terrible-Documentation/_edit#bonemapper-useful-info)
+[BoneMapper Useful Info](https://github.com/ToastedOven/CustomEmotesAPI/wiki/Terrible-Documentation#bonemapper-useful-info)
 
-[CustomAnimationClip Useful Info](https://github.com/ToastedOven/CustomEmotesAPI/wiki/Terrible-Documentation/_edit#customanimationclip-useful-info)
+[CustomAnimationClip Useful Info](https://github.com/ToastedOven/CustomEmotesAPI/wiki/Terrible-Documentation#customanimationclip-useful-info)
 
-[Possible use cases](https://github.com/ToastedOven/CustomEmotesAPI/wiki/Terrible-Documentation/_edit#possible-use-cases)
+[Possible use cases](https://github.com/ToastedOven/CustomEmotesAPI/wiki/Terrible-Documentation#possible-use-cases)
 
 ### Importing Emote Skeletons
 
