@@ -38,7 +38,7 @@ For a small example, see [the example prop page](https://github.com/ToastedOven/
 
 Once you have all the assets you need, create an Assetbundle and import it into your dll project.
 
-For more info, see [INSERT DOWNLOAD ASSETBUNDLE PROGRAM AND STUFF HERE]
+For more info, see [the AssetBundle tutorial](https://github.com/ToastedOven/CustomEmotesAPI/wiki/AssetBundle-tutorial)
 
 #### Using WWise
 
@@ -83,7 +83,7 @@ Once you have your prefab, it should automatically have an Animator. However, if
 
 Once you have your emote skeleton prefab, create an Assetbundle and import it into your dll project.
 
-For more info, see [INSERT DOWNLOAD ASSETBUNDLE PROGRAM AND STUFF HERE]
+For more info, see [the AssetBundle tutorial](https://github.com/ToastedOven/CustomEmotesAPI/wiki/AssetBundle-tutorial)
 
 #### Setup the prefab to be imported
 
