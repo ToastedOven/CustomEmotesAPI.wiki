@@ -107,5 +107,3 @@ Once you have your Assetbundle imported. All that's left is to import your emote
                 }
             }
         }
-
-For more info, see [the page for importing emote skeletons](https://github.com/ToastedOven/CustomEmotesAPI/wiki/Import-Emote-Skeleton-Into-Game)
