@@ -104,6 +104,10 @@ Here I will document (probably) everything you can do when Importing Emotes/Emot
 
 * Uses the scale value from earlier to scale any assigned props up or down to the character's size.
 
+##### BoneMapper.SetAnimationSpeed
+
+* float speed (Sets the animator speed, reset to 1 whenever an emote plays so set it after you start an animation)
+
 ##### BoneMapper.SetAutoWalk
 
 * float speed (sets autoWalkSpeed)
