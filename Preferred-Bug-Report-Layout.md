@@ -2,6 +2,7 @@ When you want to report a bug, please follow the following steps to best help me
 
 * Have a small video demonstrating the bug, if you do not know how please follow the ShareX guide below
 * Send the .log file, these are usually located in your BepinEx folder, either in your game files or in your r2modman profile 
+
 ![log file](https://i.imgur.com/boU1tSx.png)
 
 * Send your r2modman code. This way if needed, I can do a quick check with a fresh profile with your mods only.
