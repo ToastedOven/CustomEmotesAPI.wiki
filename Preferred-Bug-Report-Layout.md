@@ -1,5 +1,5 @@
 # BEFORE YOU REPORT A BUG
-* Make sure ALL your mods are up to date and everyone involved has the same exact mod list/versions. If that doesn't work, then proceed.
+* Make sure ALL your mods are up to date and everyone involved has the same exact mod list/versions. If that doesn't fix your issue, then proceed.
 
 # Report Flow
 When you want to report a bug, please follow the following steps to best help me help you.
