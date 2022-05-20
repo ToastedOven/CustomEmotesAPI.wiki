@@ -84,8 +84,9 @@ Here I will document (probably) everything you can do when Importing Emotes/Emot
 * public List\<GameObject> props (Props which you can assign to a BoneMapper, deleted every time a new animation is played, unless...)
 * public bool preserveProps = false (If true, prevents props from being cleared at the start of a new animation, then resets back to false)
 * public float scale = 1.0f (Auto set during ImportArmature, determines how big the survivor is in relation to Bandit. This is used for scaling props or scaling the character during animations that keep everyone the same size. If you are not happy with auto setting since it's not a perfect system, you can change it after you call ImportArmature)
-* public float autoWalkSpeed = 0 (Reset to 0 whenever a new animation plays. Sets auto walking speed to whatever value specified, this can theoretically let you bypass your max move speed, however...)
+* public float autoWalkSpeed = 0 (NOTE: this would more accurately be maxWalkSpeed, however I do not want to break existing code so it will stay as is. Reset to 0 whenever a new animation plays. Sets auto walking speed to whatever value specified, this can theoretically let you bypass your max move speed, however...)
 * public bool overrideMoveSpeed = false (Reset to false whenever a new animation plays. When on, prevents user from performing normal movement actions (except jumping) during animation, this, in combination with autoWalkSpeed, let's a user create an autowalk which will always be consistent in speed)
+* public bool autoWalk = false (Reset to false whenever a new animation plays. When on, causes BoneMapper to automatically walk forward)
 * public GameObject currentEmoteSpot = null (The current emote spot (if any) that is being used by the BoneMapper)
 * public bool worldProp = false (Whether or not the BoneMapper is a world prop)
 * public GameObject parentGameObject (For some animations, you might want to lock a character to a specific gameobject, providing a ton more options for movement, this is automatically removed at the start of any animation unless...)
@@ -112,6 +113,7 @@ Here I will document (probably) everything you can do when Importing Emotes/Emot
 
 * float speed (sets autoWalkSpeed)
 * bool overrideBaseMovement (sets overrideMoveSpeed)
+* bool autoWalk (sets autoWalk 
 * Just a helper function, not much to see here
 
 ### CustomAnimationClip Useful Info
