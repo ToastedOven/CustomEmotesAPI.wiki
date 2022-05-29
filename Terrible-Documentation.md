@@ -91,6 +91,7 @@ Here I will document (probably) everything you can do when Importing Emotes/Emot
 * public bool worldProp = false (Whether or not the BoneMapper is a world prop)
 * public GameObject parentGameObject (For some animations, you might want to lock a character to a specific gameobject, providing a ton more options for movement, this is automatically removed at the start of any animation unless...)
 * public bool preserveParent = false (if set to true, switches back to false and prevents the parentGameObject from being decoupled)
+* public Vector3 startingPos (Auto set when you call AssignParentGameObject, assigns itself to the player position before they snap to the parent, if the position is the same after the parent gets deleted, the player will simply remain in place instead of teleporting to the nearest safe node. In certain scenarios, you could manually set this after it's auto-assigned to if your specific emote would benefit from it.)
 
 ##### BoneMapper.AssignParentGameObject
 
