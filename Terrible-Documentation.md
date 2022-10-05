@@ -44,6 +44,8 @@ Here I will document (probably) everything you can do when Importing Emotes/Emot
 * int startPref = -1 (Spot in animationClip array where a BoneMapper will play when there is no other instance of said emote playing, -1 is random, -2 is sequential, anything else is what you make it to be)
 * int joinPref = -1 (Spot in animationClip array where a BoneMapper will play when there is at least one other instance of said emote playing, -1 is random, -2 is sequential, anything else is what you make it to be)
 * JoinSpot[] joinSpots = null (Array of join spots which will appear when the animation is playing)
+* `Action<BoneMapper>` customPostEventCodeSync See [Advanced Mode](https://github.com/ToastedOven/CustomEmotesAPI/wiki/Terrible-Documentation#advanced-mode) beneath for more info
+* `Action<BoneMapper>` customPostEventCodeNoSync See [Advanced Mode](https://github.com/ToastedOven/CustomEmotesAPI/wiki/Terrible-Documentation#advanced-mode) beneath for more info
 
 ##### JoinSpot
 
@@ -128,3 +130,14 @@ Here I will document (probably) everything you can do when Importing Emotes/Emot
 * If you have multiple SEPERATE emotes but still want them all to sync together, consider keeping track of the syncPos of the first CustomAnimationClip you setup and then applying it to all other animations you want to sync up. You could grab it by calling something along the lines of: int syncpos = BoneMapper.animClips[emoteName].syncPos
 * If you join at a join spot, you will probably want to lock your position in with the host. Consider setting up a listener on emoteSpotJoined_Body. If the emotespot's name is equal to whatever you called it, create a new GameObject, we'll call it G. First off, play whatever animation is required, then assign G to the joinerMapper's props. Set G's parent to the hostMapper's transform and setup G's local transform data to be correct, possible all Vector3.zero. Finally on joinerMapper, call AssignParentGameObject with G as the parent.
 * If you subscribe to animChanged, you can check if the newAnimation is equal to "AutoWalkAnimation" (just for example, this isn't a real animation) and if so, call SetAutoWalk on the BoneMapper.
+
+### Advanced Mode
+
+* In the event that you want to receive callbacks from wwise events when you are starting audio, you would probably want to change the PostEvent's that happen when emotes play. You can do this by utilizing the customPostEventCodeSync/NoSync in AnimationClipParams for any given emote. Sync/NoSync refers to whether or not the audio on your emote is supposed to sync or not. 
+![Bigma Lalls](https://user-images.githubusercontent.com/49164897/194165040-225db6cc-dfce-46a0-b146-3b5d56c693d7.png)
+* As you can see in this image, I "overwrite" the PostEvent for when the audio for this specific emote plays, no other emotes will be affected unless you specify them in their own creation.
+* IMPORTANT NOTE: I HIGHLY recommend you insert the following code as a minimum requirement for emotes with syncing audio:
+`AkSoundEngine.PostEvent(BoneMapper.startEvents[mapper.currentClip.syncPos][mapper.currEvent], CustomEmotesAPI.audioContainers[mapper.currentClip.syncPos]);`
+* IMPORTANT NOTE: I HIGHLY recommend you insert the following code as a minimum requirement for emotes without syncing audio:
+`AkSoundEngine.PostEvent(BoneMapper.startEvents[mapper.currentClip.syncPos][mapper.currEvent], mapper.gameObject);`
+* If you do not have these in their respective overrides as a minimum, you will probably run into errors. However, none of this will stop you from inserting callbacks and such into the function itself.
