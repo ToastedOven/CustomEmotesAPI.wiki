@@ -72,6 +72,8 @@ Once you have your copy, select it and go to the rig tab and select humanoid ani
 
 For more info on this see [example humanoid setup](https://github.com/ToastedOven/CustomEmotesAPI/wiki/Example-Humanoid-Setup)
 
+Also, starting from this step forward, if a video would be easier to follow you can always watch it here https://youtu.be/ixJxmpBR4kc?t=130
+
 #### Creating prefab
 
 Once you are done with this, drag your file into your scene and then back into your files to create a prefab.
