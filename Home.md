@@ -43,7 +43,7 @@ For more info, see [the AssetBundle tutorial](https://github.com/ToastedOven/Cus
 
 #### Using WWise
 
-If your emote is going to contain audio, you will need start and stop events from WWise. If you are unfamiliar with how WWise works, please buckle in and check out the [RoR2 modding wiki's page](https://github.com/risk-of-thunder/R2Wiki/wiki/Wwise---Custom-Sounds) on this topic.
+If your emote is going to contain audio, you will need start and stop events from WWise. If you are unfamiliar with how WWise works, please buckle in and check out the [RoR2 modding wiki's page](https://github.com/risk-of-thunder/R2Wiki/wiki/Mod-Creation_Assets_Sounds_WWise_Custom-Music) on this topic.
 
 #### Importing the animations to CustomEmotesAPI
 
