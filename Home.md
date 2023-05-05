@@ -61,6 +61,7 @@ For more info on all the ways to setup an animation with CustomEmotesAPI, see [p
 4. [Give the prefab an animator with root motion turned off](https://github.com/ToastedOven/CustomEmotesAPI/wiki#setting-up-the-animator)
 5. [Export the Assetbundle into your dll project](https://github.com/ToastedOven/CustomEmotesAPI/wiki#exporting-your-skeleton)
 6. [Setup the prefab to be imported upon SurvivorCatalog.Init](https://github.com/ToastedOven/CustomEmotesAPI/wiki#setup-the-prefab-to-be-imported)
+7. [Setup icon on the wheel in-game](https://github.com/ToastedOven/CustomEmotesAPI/wiki#setup-icon-on-the-wheel-in-game)
 
 #### Create a copy of the character body
 
@@ -109,3 +110,11 @@ Once you have your Assetbundle imported. All that's left is to import your emote
                 }
             }
         }
+
+#### Setup icon on the wheel in-game
+
+This step is completely optional but the emote wheel ingame supports a custom icon in the middle. If you want to modify that it's as simple as
+
+        CreateNameTokenSpritePair("CAPTAIN_BODY_NAME", Assets.Load<Sprite>("@CustomEmotesAPI_customemotespackage:assets/emotewheel/captain.png"));
+
+Obviously, you replace the items here with your name token/sprite. [You can find the template I used here](https://github.com/ToastedOven/CustomEmotesAPI/blob/main/emoteiconsmiddlethings.xcf) (please ignore the jank)
