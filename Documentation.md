@@ -1,18 +1,18 @@
 Here I will document (probably) everything you can do when Importing Emotes/EmoteSkeletons.
 
-[Importing Emote Skeletons](https://github.com/ToastedOven/CustomEmotesAPI/wiki/Terrible-Documentation#importing-emote-skeletons)
+[Importing Emote Skeletons](https://github.com/ToastedOven/CustomEmotesAPI/wiki/Documentation#importing-emote-skeletons)
 
-[Importing Animations](https://github.com/ToastedOven/CustomEmotesAPI/wiki/Terrible-Documentation#importing-animations)
+[Importing Animations](https://github.com/ToastedOven/CustomEmotesAPI/wiki/Documentation#importing-animations)
 
-[When Animation Plays](https://github.com/ToastedOven/CustomEmotesAPI/wiki/Terrible-Documentation#when-animation-plays)
+[When Animation Plays](https://github.com/ToastedOven/CustomEmotesAPI/wiki/Documentation#when-animation-plays)
 
-[When Emote Spot Joined](https://github.com/ToastedOven/CustomEmotesAPI/wiki/Terrible-Documentation#when-emote-spot-joined)
+[When Emote Spot Joined](https://github.com/ToastedOven/CustomEmotesAPI/wiki/Documentation#when-emote-spot-joined)
 
-[BoneMapper Useful Info](https://github.com/ToastedOven/CustomEmotesAPI/wiki/Terrible-Documentation#bonemapper-useful-info)
+[BoneMapper Useful Info](https://github.com/ToastedOven/CustomEmotesAPI/wiki/Documentation#bonemapper-useful-info)
 
-[CustomAnimationClip Useful Info](https://github.com/ToastedOven/CustomEmotesAPI/wiki/Terrible-Documentation#customanimationclip-useful-info)
+[CustomAnimationClip Useful Info](https://github.com/ToastedOven/CustomEmotesAPI/wiki/Documentation#customanimationclip-useful-info)
 
-[Possible use cases](https://github.com/ToastedOven/CustomEmotesAPI/wiki/Terrible-Documentation#possible-use-cases)
+[Possible use cases](https://github.com/ToastedOven/CustomEmotesAPI/wiki/Documentation#possible-use-cases)
 
 ### Importing Emote Skeletons
 
@@ -44,8 +44,8 @@ Here I will document (probably) everything you can do when Importing Emotes/Emot
 * int startPref = -1 (Spot in animationClip array where a BoneMapper will play when there is no other instance of said emote playing, -1 is random, -2 is sequential, anything else is what you make it to be)
 * int joinPref = -1 (Spot in animationClip array where a BoneMapper will play when there is at least one other instance of said emote playing, -1 is random, -2 is sequential, anything else is what you make it to be)
 * JoinSpot[] joinSpots = null (Array of join spots which will appear when the animation is playing)
-* `Action<BoneMapper>` customPostEventCodeSync See [Advanced Mode](https://github.com/ToastedOven/CustomEmotesAPI/wiki/Terrible-Documentation#advanced-mode) beneath for more info
-* `Action<BoneMapper>` customPostEventCodeNoSync See [Advanced Mode](https://github.com/ToastedOven/CustomEmotesAPI/wiki/Terrible-Documentation#advanced-mode) beneath for more info
+* `Action<BoneMapper>` customPostEventCodeSync See [Advanced Mode](https://github.com/ToastedOven/CustomEmotesAPI/wiki/Documentation#advanced-mode) beneath for more info
+* `Action<BoneMapper>` customPostEventCodeNoSync See [Advanced Mode](https://github.com/ToastedOven/CustomEmotesAPI/wiki/Documentation#advanced-mode) beneath for more info
 
 ##### JoinSpot
 
