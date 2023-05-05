@@ -2,7 +2,7 @@
 
 * [Creating Emotes](https://github.com/ToastedOven/CustomEmotesAPI/wiki#creating-emotes)
 * [Creating Emote Skeletons](https://github.com/ToastedOven/CustomEmotesAPI/wiki#creating-emote-skeletons-aka-add-support-for-modded-characters)
-* [Code Documentation](https://github.com/ToastedOven/CustomEmotesAPI/wiki/Terrible-Documentation)
+* [Code Documentation](https://github.com/ToastedOven/CustomEmotesAPI/wiki/Documentation)
 
 ## Creating Emotes
 
