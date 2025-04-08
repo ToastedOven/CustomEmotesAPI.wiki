@@ -93,23 +93,11 @@ For more info, see [the AssetBundle tutorial](https://github.com/ToastedOven/Cus
 
 Once you have your Assetbundle imported. All that's left is to import your emote skeleton into the game. You will want to hook into SurvivorCatalog.Init and call something along the lines of:
 
-        On.RoR2.SurvivorCatalog.Init += (orig) =>
-        {
-            orig();
-            if (!setup)
-            {
-                setup = true;
-                foreach (var item in SurvivorCatalog.allSurvivorDefs)
-                {
-                    if (item.bodyPrefab.name == "RobPaladinBody")
-                    {
-                        var skele = Assets.Load<GameObject>("fineilldoitmyself/animPaladin.prefab");
-                        CustomEmotesAPI.ImportArmature(item.bodyPrefab, skele);
-                        skele.GetComponentInChildren<BoneMapper>().scale = 1.5f;
-                    }
-                }
-            }
-        }
+`GameObject emotePrefab = Assets.Load<GameObject>("fineilldoitmyself/animPaladin.prefab"); // Load your body emote prefab`
+`GameObject bodyPrefab = Assets.Load<GameObject>("paladin/PaladinBody.prefab"); // Load your body prefab`
+`CustomEmotesAPI.ImportArmature(bodyPreab emotePrefab);`
+
+`emotePrefab.GetComponentInChildren<BoneMapper>().scale = 1.5f; // Scale emote prefab for props if needed`
 
 #### Setup icon on the wheel in-game
 
